@@ -23,7 +23,7 @@ dependencies = [
     "platformdirs",
 
     #OpenAI (used by the Hugging Face backend)
-    "openai==2.28.0",
+    "openai==3.60.0",
 
     #Reachy mini
     "reachy_mini_dances_library",
